@@ -1,5 +1,7 @@
 # OFD to PDF Codex Skill
 
+Language: English | [简体中文](README.zh-CN.md)
+
 Convert OFD (Open Fixed-layout Document, GB/T 33190-2016) files to PDF from Codex or directly from the command line.
 
 The skill prefers a Windows PowerShell backend that uses `Spire.Pdf.Conversion.OfdConverter` from [taurusxin/Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf), which usually preserves fixed-layout tables better than rebuilding the page manually. It also includes an `easyofd` Python fallback for portability and debugging.

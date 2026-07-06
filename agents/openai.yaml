@@ -1,0 +1,4 @@
+interface:
+  display_name: "OFD to PDF"
+  short_description: "Convert Chinese OFD documents to PDF."
+  default_prompt: "Use $ofd-to-pdf to convert OFD files into PDF files."

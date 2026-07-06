@@ -4,7 +4,7 @@ This repository contains a Codex skill plus small wrapper scripts. It does not v
 
 ## taurusxin/Ofd2Pdf
 
-- Project: https://github.com/taurusxin/Ofd2Pdf
+- Project: [taurusxin/Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf)
 - License shown by the upstream project: MIT.
 - Usage in this repository: `scripts/ofd2pdf_spire.ps1` can download the upstream `Ofd2Pdf` 1.2 release asset at runtime when `Spire.Pdf.dll` is not already available locally.
 
@@ -26,6 +26,6 @@ This repository does not grant a Spire.PDF license. If you use the Spire backend
 
 ## gqx123/claude-skill-ofd2pdf
 
-- Project: https://github.com/gqx123/claude-skill-ofd2pdf
+- Project: [gqx123/claude-skill-ofd2pdf](https://github.com/gqx123/claude-skill-ofd2pdf)
 - License shown by the upstream project: MIT.
 - Usage in this repository: the Python fallback script follows the base64 input pattern used by that project.

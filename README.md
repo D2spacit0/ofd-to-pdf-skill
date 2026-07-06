@@ -2,7 +2,7 @@
 
 Convert OFD (Open Fixed-layout Document, GB/T 33190-2016) files to PDF from Codex or directly from the command line.
 
-The skill prefers a Windows PowerShell backend that uses `Spire.Pdf.Conversion.OfdConverter` from `taurusxin/Ofd2Pdf`, which usually preserves fixed-layout tables better than rebuilding the page manually. It also includes an `easyofd` Python fallback for portability and debugging.
+The skill prefers a Windows PowerShell backend that uses `Spire.Pdf.Conversion.OfdConverter` from [taurusxin/Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf), which usually preserves fixed-layout tables better than rebuilding the page manually. It also includes an `easyofd` Python fallback for portability and debugging.
 
 This repository does not vendor Spire.PDF, easyofd, or the upstream Ofd2Pdf release asset. Those dependencies remain under their own licenses and terms.
 
@@ -81,8 +81,8 @@ python .\scripts\ofd2pdf.py "C:\path\input.ofd" --debug
 
 ## Attribution
 
-- The Spire backend follows the practical OFD conversion path used by `taurusxin/Ofd2Pdf`.
-- The `easyofd` fallback follows the base64 input pattern used by `gqx123/claude-skill-ofd2pdf`.
+- The Spire backend follows the practical OFD conversion path used by [taurusxin/Ofd2Pdf](https://github.com/taurusxin/Ofd2Pdf).
+- The `easyofd` fallback follows the base64 input pattern used by [gqx123/claude-skill-ofd2pdf](https://github.com/gqx123/claude-skill-ofd2pdf).
 - Runtime dependencies are not vendored in this repository and remain under their own licenses.
 - See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependency and licensing notes.
 
